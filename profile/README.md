@@ -44,12 +44,12 @@ You get what you need. Nothing less.
 
 
 ## 🧠 Our Focus
+- Thoughtful **UI/UX** and brand design  
 - Modern **JavaScript applications** (Vue, Nuxt, Ionic)  
 - Real **mobile and web apps**, not just ones that *feel* native  
 - Powerful **CMS** solutions for content-driven websites  
 - Flexible **eCommerce** systems built to scale  
 - Clean, maintainable **APIs** and integrations  
-- Thoughtful **UI/UX** and brand design  
 
 
 ## 🌟 Some Things We’ve Built
