@@ -58,7 +58,7 @@ You get what you need. Nothing less.
 |----------|-------------|-------------|-----|
 | 🧾 **Prinz & Fichtl Steuerberatungsgesellschaft mbH** | Website for tax office | Nuxt 3 | [pf-steuer.de](https://www.pf-steuer.de/) |
 | 🌿 **IKM** | Website for alternative medicine | Nuxt 3 | [ikm-institut.cz](https://www.ikm-institut.cz/) |
-| 💬 **WORT App** | In progress – Social media app *(we need your input!)* | Go, Ionic | [wort-app.com](https://www.wort-app.com/) |
+| 💬 **WORTLING** | In progress – Social media app *(we need your input!)* | Go, Ionic | [wortling.com](https://www.wortling.com/) |
 | 💼 **Facturo** | Platform to handle clients, offers, and invoices | Laravel, Vue | — |
 
 
